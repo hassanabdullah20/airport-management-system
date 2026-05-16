@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Airport Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container dashboard">
+    <h1>Dashboard</h1>
+    <p id="welcome"></p>
+
+    <nav class="nav-panel">
+        <a href="booking.html" class="btn-link">Create Booking</a>
+        <a href="passengers.html" class="btn-link">Passengers</a>
+        <a href="airports.html" class="btn-link">Airports</a>
+        <button type="button" onclick="logout()">Logout</button>
+    </nav>
+
+    <section>
+        <h2>Recent Bookings</h2>
+        <ul id="bookingList"></ul>
+    </section>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

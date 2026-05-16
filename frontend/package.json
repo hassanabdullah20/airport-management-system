@@ -1,0 +1,15 @@
+{
+  "name": "airport-management-frontend",
+  "version": "1.0.0",
+  "description": "Airport Management System UI",
+  "scripts": {
+    "prestart": "npm install",
+    "start": "serve . -l 3000",
+    "predev": "npm install",
+    "dev": "serve . -l 3000"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

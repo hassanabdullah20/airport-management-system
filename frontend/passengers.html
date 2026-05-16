@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passengers - Airport Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Passenger Management</h2>
+
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Phone">
+    <input type="text" id="passportId" placeholder="Passport ID">
+
+    <button type="button" onclick="addPassenger()">Add Passenger</button>
+    <a href="dashboard.html" class="back-link">Back to Dashboard</a>
+
+    <p id="msg" class="message"></p>
+
+    <ul id="passengerList"></ul>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/passengers.js"></script>
+</body>
+</html>

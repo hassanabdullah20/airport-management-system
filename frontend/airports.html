@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airports - Airport Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Airport Management</h2>
+
+    <input type="text" id="name" placeholder="Airport Name" required>
+    <input type="text" id="city" placeholder="City" required>
+    <input type="text" id="country" placeholder="Country" required>
+    <input type="text" id="code" placeholder="Airport Code (e.g. ISB)" maxlength="5">
+
+    <button type="button" onclick="addAirport()">Add Airport</button>
+    <a href="dashboard.html" class="back-link">Back to Dashboard</a>
+
+    <p id="msg" class="message"></p>
+
+    <ul id="airportList"></ul>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/airports.js"></script>
+</body>
+</html>

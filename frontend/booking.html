@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Airport Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Flight Booking</h2>
+
+    <input type="text" id="passengerName" placeholder="Passenger Name" required>
+    <input type="text" id="flightNumber" placeholder="Flight Number" required>
+    <input type="date" id="date" required>
+
+    <button type="button" onclick="createBooking()">Book Flight</button>
+    <a href="dashboard.html" class="back-link">Back to Dashboard</a>
+
+    <p id="msg" class="message"></p>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

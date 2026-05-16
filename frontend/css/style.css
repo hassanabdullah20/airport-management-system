@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f4c81 0%, #1b6ca8 50%, #87ceeb 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #1a1a2e;
+}
+
+.container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    padding: 32px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.container.dashboard {
+    max-width: 560px;
+}
+
+h1 {
+    font-size: 1.4rem;
+    color: #0f4c81;
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0f4c81;
+    box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.15);
+}
+
+button,
+.btn-link {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #0f4c81;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+button:hover,
+.btn-link:hover {
+    background: #0d3d66;
+}
+
+.nav-panel {
+    margin-bottom: 24px;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    color: #0f4c81;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.message {
+    margin-top: 12px;
+    font-size: 0.95rem;
+    min-height: 1.2em;
+}
+
+.message.error {
+    color: #c0392b;
+}
+
+.message.success {
+    color: #27ae60;
+}
+
+#bookingList,
+#passengerList {
+    list-style: none;
+    margin-top: 16px;
+}
+
+#bookingList li,
+#passengerList li {
+    padding: 10px 12px;
+    border: 1px solid #e8ecf0;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+section h2 {
+    font-size: 1rem;
+    margin-top: 8px;
+}
